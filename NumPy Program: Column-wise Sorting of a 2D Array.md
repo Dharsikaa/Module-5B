@@ -15,20 +15,29 @@ To write a **NumPy** program that sorts the elements in each column of a given 2
 ```
 import numpy as np
 
-a = np.array([[9, 3, 7], [4, 8, 2], [6, 1, 5]])
+a = np.array([[9, 3, 7],
+              [4, 8, 2],
+              [6, 1, 5]])
 
 b = np.sort(a, axis=0)
 
-print("Original Array:") print(a)
+print("Original Array:")
+print(a)
 
-print("Column-wise Sorted Array:") print(b)
+print("Column-wise Sorted Array:")
+print(b)
 ```
 
 ## Output
 ```
-Original Array: [[9 3 7] [4 8 2] [6 1 5]]
-
-Column-wise Sorted Array: [[4 1 2] [6 3 5] [9 8 7]]
+Original Array:
+[[9 3 7]
+ [4 8 2]
+ [6 1 5]]
+Column-wise Sorted Array:
+[[4 1 2]
+ [6 3 5]
+ [9 8 7]]
 ```
 ## Result
 Thus, the Python program to sort the elements of each column in ascending order using NumPy was successfully executed.
