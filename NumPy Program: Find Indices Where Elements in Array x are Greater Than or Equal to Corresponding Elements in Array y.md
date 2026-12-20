@@ -16,7 +16,8 @@ To write a Python program using **NumPy** that finds the indices where elements 
 ```
 import numpy as np
 
-x = np.array([1, 2, 3, 4, 5]) y = np.array([2, 2, 1, 5, 4])
+x = np.array([1, 2, 3, 4, 5])
+y = np.array([2, 2, 1, 5, 4])
 
 indices = np.where(x >= y)
 
